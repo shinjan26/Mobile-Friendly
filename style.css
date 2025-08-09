@@ -1,0 +1,121 @@
+/* 1. Basic desktop styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+header {
+    background: #0077cc;
+    color: white;
+    padding: 1rem;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+    padding: 0;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+}
+main {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+section, aside {
+    background: #f4f4f4;
+    padding: 10px;
+    flex: 1;
+}
+img {
+    max-width: 100%;
+    height: auto; /* Ensures images scale within container */
+}
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* 2. Media query for screens ≤ 768px */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column; /* Stack menu vertically */
+        gap: 0;
+    }
+    main {
+        flex-direction: column; /* Stack main content vertically */
+    }
+    body {
+        font-size: 16px; /* Adjust font size for mobile */
+    }
+    header h1 {
+        font-size: 1.5rem;
+    }
+    section, aside {
+        padding: 15px;
+    }
+}/* 1. Basic desktop styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+header {
+    background: #0077cc;
+    color: white;
+    padding: 1rem;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+    padding: 0;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+}
+main {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+section, aside {
+    background: #f4f4f4;
+    padding: 10px;
+    flex: 1;
+}
+img {
+    max-width: 100%;
+    height: auto; /* Ensures images scale within container */
+}
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* 2. Media query for screens ≤ 768px */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column; /* Stack menu vertically */
+        gap: 0;
+    }
+    main {
+        flex-direction: column; /* Stack main content vertically */
+    }
+    body {
+        font-size: 16px; /* Adjust font size for mobile */
+    }
+    header h1 {
+        font-size: 1.5rem;
+    }
+    section, aside {
+        padding: 15px;
+    }
+}
